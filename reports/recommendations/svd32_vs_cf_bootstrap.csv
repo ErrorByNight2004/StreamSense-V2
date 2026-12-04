@@ -1,0 +1,6 @@
+model_a,model_b,segment,metric,observed_mean_difference,ci_95_lower,ci_95_upper,bootstrap_probability_positive,users_compared,bootstrap_iterations
+binary_svd_32,item_item_cf_control,all_users,precision_at_10,0.0009904430929626414,-0.0012693310165073851,0.003232406602953951,0.8065,5755,2000
+binary_svd_32,item_item_cf_control,all_users,recall_at_10,0.016779131471593364,0.012407192554919344,0.020898864422841636,1.0,5755,2000
+binary_svd_32,item_item_cf_control,all_users,ndcg_at_10,0.006172929720205982,0.002633332511351734,0.009672251229922714,1.0,5755,2000
+binary_svd_32,item_item_cf_control,all_users,map_at_10,0.0022491146634024467,-0.0003164198622622456,0.004895118365064917,0.953,5755,2000
+binary_svd_32,item_item_cf_control,all_users,hit_rate_at_10,0.045351867940920935,0.03353171155516942,0.05716768027801911,1.0,5755,2000

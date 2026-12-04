@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streamsense"
+version = "2.1.0"
+description = "Recommendation Intelligence and Product Decision Platform"
+requires-python = ">=3.8,<3.12"
+
+dependencies = [
+    "numpy==1.22.4",
+    "pandas==2.0.3",
+    "fastapi==0.95.2",
+    "uvicorn==0.30.6",
+    "pydantic==1.10.13",
+    "streamlit==1.39.0",
+]
+
+[project.optional-dependencies]
+model-development = [
+    "scipy==1.6.2",
+    "scikit-learn==1.3.2",
+    "matplotlib==3.7.3",
+]
+
+test = [
+    "httpx==0.24.1",
+    "pytest==8.3.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"

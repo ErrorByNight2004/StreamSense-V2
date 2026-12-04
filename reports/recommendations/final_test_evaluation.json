@@ -1,0 +1,100 @@
+{
+  "experiment": "StreamSense Final Test Evaluation",
+  "test_set_used": true,
+  "test_set_used_for_tuning": false,
+  "model_selection_completed_on_validation": true,
+  "selected_model": "binary_svd_32",
+  "comparison_model": "item_item_cf",
+  "training_data": "train + validation",
+  "evaluation_data": "test",
+  "svd_dimensions": 32,
+  "positive_rating_threshold": 4.0,
+  "ranking_cutoff": 10,
+  "training_users": 6040,
+  "training_interactions": 902826,
+  "positive_training_interactions": 525386,
+  "catalogue_size": 3883,
+  "evaluation_users": 5730,
+  "bootstrap_iterations": 2000,
+  "bootstrap_method": "Paired user-level percentile bootstrap",
+  "svd_explained_variance": 0.30487948656082153,
+  "model_comparison": [
+    {
+      "model": "binary_svd_32",
+      "precision_at_10": 0.0612216404886562,
+      "recall_at_10": 0.09390147121422203,
+      "ndcg_at_10": 0.09148061442603629,
+      "map_at_10": 0.047205044867795226,
+      "hit_rate_at_10": 0.374869109947644,
+      "unique_recommended_movies": 712,
+      "catalogue_coverage": 0.18336337883080092
+    },
+    {
+      "model": "item_item_cf",
+      "precision_at_10": 0.05542757417102967,
+      "recall_at_10": 0.07128169418877284,
+      "ndcg_at_10": 0.07724750330276543,
+      "map_at_10": 0.039463984541848546,
+      "hit_rate_at_10": 0.32146596858638743,
+      "unique_recommended_movies": 383,
+      "catalogue_coverage": 0.09863507597218646
+    }
+  ],
+  "bootstrap_results": {
+    "precision_at_10": {
+      "observed_mean_difference": 0.005794066317626527,
+      "ci_95_lower": 0.0034197207678883074,
+      "ci_95_upper": 0.008045811518324605,
+      "bootstrap_probability_positive": 1.0,
+      "users_compared": 5730,
+      "bootstrap_iterations": 2000
+    },
+    "recall_at_10": {
+      "observed_mean_difference": 0.022619777025449195,
+      "ci_95_lower": 0.018311562557872245,
+      "ci_95_upper": 0.027189026180897947,
+      "bootstrap_probability_positive": 1.0,
+      "users_compared": 5730,
+      "bootstrap_iterations": 2000
+    },
+    "ndcg_at_10": {
+      "observed_mean_difference": 0.014233111123270858,
+      "ci_95_lower": 0.010617852085152547,
+      "ci_95_upper": 0.017843867929502932,
+      "bootstrap_probability_positive": 1.0,
+      "users_compared": 5730,
+      "bootstrap_iterations": 2000
+    },
+    "map_at_10": {
+      "observed_mean_difference": 0.0077410603259466795,
+      "ci_95_lower": 0.005235533257280355,
+      "ci_95_upper": 0.010354862528482079,
+      "bootstrap_probability_positive": 1.0,
+      "users_compared": 5730,
+      "bootstrap_iterations": 2000
+    },
+    "hit_rate_at_10": {
+      "observed_mean_difference": 0.05340314136125655,
+      "ci_95_lower": 0.04118673647469459,
+      "ci_95_upper": 0.06527486910994762,
+      "bootstrap_probability_positive": 1.0,
+      "users_compared": 5730,
+      "bootstrap_iterations": 2000
+    }
+  },
+  "coverage": {
+    "binary_svd_32": {
+      "unique_recommended_movies": 712,
+      "catalogue_coverage": 0.18336337883080092
+    },
+    "item_item_cf": {
+      "unique_recommended_movies": 383,
+      "catalogue_coverage": 0.09863507597218646
+    }
+  },
+  "execution_time_seconds": 34.30312466621399,
+  "artifacts": [
+    "svd32_final_model.npz",
+    "item_similarity_train_validation.npy"
+  ]
+}

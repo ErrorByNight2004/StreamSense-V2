@@ -1,0 +1,31 @@
+{
+    "project": "StreamSense 2.0",
+    "feature_version": "v1",
+    "model_feature_source": "training split only",
+    "historical_analytics_source": "complete canonical interactions",
+    "global_training_rating_mean": 3.6173844704094518,
+    "users": 6040,
+    "movies": 3883,
+    "genres": 18,
+    "user_genre_preference_rows": 91309,
+    "movies_without_training_ratings": 216,
+    "historical_activity_segments": {
+        "Moderate activity": 3045,
+        "High activity": 1954,
+        "Power user": 955,
+        "Low activity": 86
+    },
+    "feature_files": [
+        "user_features.csv",
+        "movie_features.csv",
+        "movie_genres.csv",
+        "user_genre_preferences.csv",
+        "genre_features.csv"
+    ],
+    "chart_files": [
+        "rating_distribution.png",
+        "monthly_activity.png",
+        "genre_demand.png",
+        "top_movies.png"
+    ]
+}

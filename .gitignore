@@ -1,0 +1,82 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+*.bak
+*.phase4*
+
+# Local datasets, generated data and databases
+data/**
+!data/**/
+!data/**/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated artifacts
+artifacts/**
+!artifacts/recommendation/
+artifacts/recommendation/**
+!artifacts/recommendation/svd32_final_model.npz
+
+# Generated reports
+reports/business/*
+reports/eda/*
+reports/recommendations/*
+
+# Retain selected EDA documentation
+!reports/eda/EDA_AND_FEATURES_REPORT.md
+!reports/eda/eda_summary.json
+
+# Retain final recommendation evaluation evidence
+!reports/recommendations/final_test_evaluation.json
+!reports/recommendations/final_test_model_comparison.csv
+!reports/recommendations/svd32_vs_cf_bootstrap.csv
+
+scripts/audit_data_integrity.py
+
+# Legacy and one-time development helpers
+scripts/audit_legacy_project.py
+scripts/patch_experiment_integration.py
+
+# Generated Python package metadata
+*.egg-info/
+
+# Local backups and temporary development files
+apps/streamlit_app.py.backup_*
+apps/streamlit_app.py.before_*
+apps/streamlit_app.py.pre_*
+apps/streamlit_app_backup.py
+pyproject.toml.backup
+poster_test.py
+StreamSense-UI-Redesign.zip
