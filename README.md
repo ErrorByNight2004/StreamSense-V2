@@ -156,85 +156,32 @@ StreamSense explores how recommendation intelligence can help address these chal
 
 ## 3. System Architecture
 
+```mermaid
+flowchart TB
+    A["MovieLens Historical Ratings"] --> B["Data Preparation"]
+    B --> C["Chronological Train / Validation / Test Split"]
+    C --> D["Feature Engineering"]
+    D --> E["Binary SVD32 Recommendation Model"]
 
+    E --> F["Offline Model Evaluation"]
+    E --> G["Recommendation Service"]
 
-```text
+    G --> H["FastAPI Backend"]
+    H --> I["Streamlit Product Interface"]
 
-MovieLens Historical Ratings
+    I --> J["Product Event Tracking"]
+    I --> K["User-Level Experiment Assignment"]
 
-&#x20;          |
+    J --> L["Product Analytics Dashboard"]
+    K --> M["Experimentation Dashboard"]
 
-&#x20;          v
-
-&#x20;    Data Preparation
-
-&#x20;          |
-
-&#x20;          v
-
-&#x20;  Feature Engineering
-
-&#x20;          |
-
-&#x20;          v
-
-&#x20; Recommendation Models
-
-&#x20;          |
-
-&#x20;          v
-
-&#x20; Offline Model Evaluation
-
-&#x20;          |
-
-&#x20;          v
-
-&#x20;    Binary SVD32 Model
-
-&#x20;          |
-
-&#x20;          v
-
-&#x20;   Recommendation API
-
-&#x20;          |
-
-&#x20;          v
-
-&#x20;   Streamlit Product UI
-
-&#x20;          |
-
-&#x20;     +----+-----+
-
-&#x20;     |          |
-
-&#x20;     v          v
-
-Product       Experimentation
-
-Analytics     Framework
-
-&#x20;     |          |
-
-&#x20;     +----+-----+
-
-&#x20;          |
-
-&#x20;          v
-
-&#x20; Product Decision Insights
-
+    L --> N["Product Decision Insights"]
+    M --> N
+    F --> N
 ```
 
+The architecture connects recommendation modelling and offline evaluation with application serving, product analytics, and experimentation. This enables recommendation performance and product behaviour to inform product decisions.
 
-
-The platform separates offline recommendation evaluation from application-level recommendation serving and synthetic product analytics.
-
-
-
----
 
 
 
@@ -466,10 +413,6 @@ cd StreamSense-V2
 
 
 
-The repository URL above assumes the GitHub repository will be named `StreamSense-V2` under `ErrorByNight2004`. Update it if you choose a different repository name.
-
-
-
 ### Create a virtual environment
 
 
@@ -550,11 +493,11 @@ The running application expects these files under:
 
 data/processed/v2/
 
-&#x20;   movies.csv
+    movies.csv
 
-&#x20;   train.csv
+    train.csv
 
-&#x20;   validation.csv
+    validation.csv
 
 ```
 
