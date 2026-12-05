@@ -283,101 +283,55 @@ Detailed evaluation evidence is available in:
 
 
 
+
 ## 6. Repository Structure
 
-
-
 ```text
-
 StreamSense-V2/
-
-├── apps/
-
-│   ├── new.py
-
-│   └── streamlit_app.py
-
-├── artifacts/
-
-│   └── recommendation/
-
-│       └── svd32_final_model.npz
-
-├── data/
-
-│   ├── raw/
-
-│   ├── interim/
-
-│   ├── processed/
-
-│   └── features/
-
-├── docs/
-
-│   ├── analytics/
-
-│   ├── architecture/
-
-│   ├── experiments/
-
-│   └── product/
-
-├── reports/
-
-│   ├── eda/
-
-│   └── recommendations/
-
-├── scripts/
-
-├── sql/
-
-│   └── analytics/
-
-├── src/
-
-│   └── streamsense/
-
-│       ├── analytics/
-
-│       ├── api/
-
-│       ├── data/
-
-│       ├── experiments/
-
-│       ├── recommenders/
-
-│       └── serving/
-
-├── tests/
-
-│   ├── api/
-
-│   ├── experiments/
-
-│   └── unit/
-
-├── .env.example
-
-├── .gitignore
-
-├── pyproject.toml
-
-└── README.md
-
+|-- apps/
+|   |-- new.py
+|   `-- streamlit_app.py
+|-- artifacts/
+|   `-- recommendation/
+|       `-- svd32_final_model.npz
+|-- data/
+|   |-- raw/
+|   |-- interim/
+|   |-- processed/
+|   `-- features/
+|-- docs/
+|   |-- analytics/
+|   |-- architecture/
+|   |-- experiments/
+|   `-- product/
+|-- reports/
+|   |-- eda/
+|   `-- recommendations/
+|-- scripts/
+|-- sql/
+|   `-- analytics/
+|-- src/
+|   `-- streamsense/
+|       |-- analytics/
+|       |-- api/
+|       |-- data/
+|       |-- experiments/
+|       |-- recommenders/
+|       `-- serving/
+|-- tests/
+|   |-- api/
+|   |-- experiments/
+|   `-- unit/
+|-- .env.example
+|-- .gitignore
+|-- LICENSE
+|-- pyproject.toml
+`-- README.md
 ```
-
-
 
 Generated datasets, local databases, temporary files, and unnecessary model-development artifacts are excluded from version control.
 
-
-
 The final recommendation model artifact and selected evaluation reports are retained in the repository.
-
-
 
 ---
 
